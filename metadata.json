@@ -1,0 +1,6 @@
+{
+  "name": "NexusAPK",
+  "description": "High-tech Android APK & gaming download portal with YouTube Subscribe VIP Pass, link protection, and private Supabase-powered Admin Site Customizer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
